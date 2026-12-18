@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Universitas Alkadri</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="login-body">
+  <main class="login-layout">
+    <section class="login-brand">
+      <div class="logo-mark"><svg viewBox="0 0 100 100" role="img" aria-label="Logo Universitas Alkadri"><path d="M50 8 89 78H73L50 37 27 78H11Z" fill="#8054C8"/><path d="M25 65Q50 48 75 65V80Q50 64 25 80Z" fill="#B99BE8"/><path d="M50 56V88M20 85Q35 76 50 85Q65 76 80 85" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div>
+      <h1>UNIVERSITAS ALKADRI</h1><p>Integrated Campus Administration System</p>
+      <div class="brand-symbol"><i class="fa-solid fa-building-columns"></i></div>
+    </section>
+    <section class="login-panel">
+      <form class="login-card" id="loginForm">
+        <span class="eyebrow">CAMPUS PORTAL</span><h2>Selamat Datang!</h2>
+        <p class="muted">Masuk untuk mengakses layanan administrasi universitas.</p>
+        <label for="username">Username / NIM</label>
+        <div class="input-wrap"><i class="fa-regular fa-user"></i><input id="username" required autocomplete="username" placeholder="Masukkan username atau NIM"></div>
+        <label for="password">Password</label>
+        <div class="input-wrap"><i class="fa-solid fa-lock"></i><input id="password" type="password" required autocomplete="current-password" placeholder="Masukkan password"><button type="button" class="eye-btn" id="togglePassword"><i class="fa-regular fa-eye"></i></button></div>
+        <label class="remember"><input type="checkbox" id="rememberMe"> Ingat saya</label>
+        <button class="btn btn-primary btn-block" type="submit">Login <i class="fa-solid fa-arrow-right"></i></button>
+        <div class="demo-box"><b>Akun demo administrator</b><span>admin / admin123</span><b>Akun demo mahasiswa</b><span>2024001 / mhs123</span></div>
+        <p class="copyright">© 2026 Universitas Alkadri</p>
+        <p id="loginMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+</body></html>
